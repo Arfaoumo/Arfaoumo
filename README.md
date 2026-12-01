@@ -12,7 +12,7 @@
 
 Pendant mon stage chez Designet Web Agency, j’ai pris en charge le backend et la base MongoDB d’un ERP. J’ai développé les API pour les ventes, les achats, les stocks et les paiements, puis écrit des tests d’intégration avec Jest et Supertest.
 
-[Backend](https://github.com/Arfaoumo/ERP_Backend) · [Tests d’intégration](https://github.com/Arfaoumo/ERP_Backend/blob/master/test/api.test.js) · [Frontend](https://github.com/Arfaoumo/ERP_Frontend)
+[Backend](https://github.com/Arfaoumo/ERP_Backend) · [Frontend](https://github.com/Arfaoumo/ERP_Frontend)
 
 ### Bioma
 
